@@ -1,0 +1,59 @@
+*{box-sizing:border-box}
+:root{--bg:#faf7f3;--ink:#231f1c;--ink2:#5d554f;--line:#e6ded5;--accent:#7a4a2b;--card:#fff}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans Arabic","Segoe UI",Tahoma,"Geeza Pro","Arial",sans-serif;line-height:1.85;font-size:17px}
+body.darb{--accent:#7a4a2b;--bg:#faf6f1}
+body.nasl{--accent:#1f2a37;--bg:#f4f4f2}
+body.sukkar{--accent:#b04a63;--bg:#fdf6f6}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px 40px}
+nav{display:flex;flex-wrap:wrap;gap:6px 20px;padding:14px 18px;border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5;justify-content:center}
+nav a{color:var(--ink2);text-decoration:none;padding:6px 0;font-weight:600}
+nav a.on{color:var(--accent);border-bottom:2px solid var(--accent)}
+.badge{display:inline-block;background:#fff3d6;color:#6b4a00;border:1px solid #ecd49a;border-radius:999px;padding:2px 14px;font-size:14px;margin:22px 0 0}
+.eyebrow{color:var(--accent);font-weight:700;margin:26px 0 0}
+h1{font-size:clamp(26px,6vw,40px);line-height:1.4;margin:10px 0 12px}
+h2{font-size:22px;margin:38px 0 12px}
+.lead{font-size:18px;color:var(--ink2);margin:0 0 20px}
+.brandrow{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin-top:18px}
+.brand{font-size:28px;font-weight:800;color:var(--accent);margin:0}
+.cat{color:var(--ink2);margin:0;font-size:15px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 22px}
+.btn{display:inline-block;padding:11px 24px;border-radius:10px;font-weight:700;font-size:16px;cursor:default}
+.btn.p{background:var(--accent);color:#fff}
+.btn.g{border:1.5px solid var(--accent);color:var(--accent)}
+.hero{width:100%;height:auto;border-radius:14px;display:block}
+.cap{font-size:14px;color:var(--ink2);margin:8px 0 0}
+.feat{display:grid;gap:12px;margin:26px 0}
+@media(min-width:640px){.feat{grid-template-columns:repeat(3,1fr)}}
+.f{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.f b{display:block;color:var(--accent)}
+.f span{font-size:15px;color:var(--ink2)}
+.rows{background:var(--card);border:1px solid var(--line);border-radius:12px}
+.r{display:flex;justify-content:space-between;gap:14px;padding:13px 16px;border-bottom:1px solid var(--line)}
+.r:last-child{border:0}
+.r b{display:block}
+.r small{color:var(--ink2);font-size:14px}
+.r .v{font-weight:800;white-space:nowrap;color:var(--accent)}
+ol,ul{padding-inline-start:24px}
+li{margin:6px 0}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+dt{color:var(--ink2)} dd{margin:0;font-weight:600}
+.note{background:#fff8e6;border:1px solid #ecd49a;border-radius:12px;padding:12px 16px;margin:16px 0;font-size:15px}
+.cards{display:grid;gap:16px;margin:22px 0}
+@media(min-width:640px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.cb{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.cn{font-size:22px;font-weight:800;margin:0}
+.cc{font-size:14px;color:var(--ink2);margin:0 0 6px}
+.ct{font-size:15px;margin:0 0 10px}
+.go{margin-top:auto;font-weight:700;color:#7a4a2b}
+.prods{display:grid;gap:14px}
+@media(min-width:640px){.prods{grid-template-columns:repeat(3,1fr)}}
+.p1{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:0}
+.p1 img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.p1 figcaption{padding:10px 14px 14px}
+.p1 b{display:block}.p1 small{color:var(--ink2)}.p1 .v{display:block;font-weight:800;color:var(--accent);margin-top:4px}
+.back{margin:34px 0 0}
+.back a{color:var(--accent);font-weight:700}
+footer{border-top:1px solid var(--line);padding:20px 18px 40px;text-align:center;color:var(--ink2);font-size:14px;max-width:760px;margin:0 auto}
